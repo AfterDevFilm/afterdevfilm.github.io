@@ -1,1 +1,1 @@
-export const UPDATE_NOTE={date:"11월 25일 ·",text:"iPhone 앱이 App Store에 출시됐어요."};
+export const UPDATE_NOTE={date:"11월 30일 ·",text:"촬영 정보 프레임에 넣을 정보를 하나씩 고르고, 줄 수와 정렬도 정할 수 있어요. 고른 정보와 줄 수·정렬은 이 브라우저에 기억해요."};

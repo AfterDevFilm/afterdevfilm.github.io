@@ -311,14 +311,52 @@
         <canvas id="frame-preview" aria-label="촬영 정보 프레임 미리보기"></canvas>
       </figure>
       <p id="preview-helper" class="preview-helper" aria-hidden="true">입력하신 정보는 모두 사진 정보에 들어가요.</p>
-      <fieldset class="frame-choice" aria-label="촬영 정보 프레임">
-        <legend class="visually-hidden">촬영 정보 프레임</legend>
+      <h2 id="frame-choice-title">내보낼 모양 고르기</h2>
+      <fieldset class="frame-choice" aria-labelledby="frame-choice-title">
+        <legend class="visually-hidden">내보낼 모양 고르기</legend>
         <div class="mode-options">
           <label><input type="radio" name="frame-mode" value="off"><span>사진만</span></label>
-          <label><input type="radio" name="frame-mode" value="simple"><span>간단히</span></label>
-          <label><input type="radio" name="frame-mode" value="detail"><span>자세히</span></label>
+          <label><input type="radio" name="frame-mode" value="framed" aria-describedby="frame-card-guide"><span>프레임</span></label>
         </div>
       </fieldset>
+      <p id="frame-card-guide" class="export-blocker" role="status" hidden></p>
+      <div id="frame-settings" hidden>
+        <div class="segmented-row">
+          <span class="setting-label">줄 수</span>
+          <div class="segmented" role="group" aria-label="줄 수">
+            <button type="button" data-caption-rows="1" aria-label="줄 수, 한 줄" aria-pressed="false">한 줄</button>
+            <button type="button" data-caption-rows="2" aria-label="줄 수, 두 줄" aria-pressed="true" class="selected">두 줄</button>
+          </div>
+        </div>
+        <div id="caption-align-row" class="segmented-row" hidden>
+          <span class="setting-label">정렬</span>
+          <div class="segmented three" role="group" aria-label="정렬">
+            <button type="button" data-caption-align="left" aria-label="정렬, 왼쪽" aria-pressed="false">왼쪽</button>
+            <button type="button" data-caption-align="center" aria-label="정렬, 가운데" aria-pressed="true" class="selected">가운데</button>
+            <button type="button" data-caption-align="right" aria-label="정렬, 오른쪽" aria-pressed="false">오른쪽</button>
+          </div>
+        </div>
+        <section class="frame-items-section" aria-labelledby="frame-items-toggle">
+          <div class="section-title-row">
+            <button id="frame-items-toggle" class="text-button" type="button" aria-expanded="true" aria-controls="frame-items-list" aria-describedby="frame-items-state">촬영 정보 선택 <span aria-hidden="true">⌃</span></button>
+            <span id="frame-items-state" class="visually-hidden">펼침</span>
+            <button id="toggle-frame-items" class="text-button" type="button">전체 해제</button>
+          </div>
+          <div id="frame-items-list">
+            <label class="switch-row"><input type="checkbox" data-frame-item="camera" checked><span>카메라</span></label>
+            <label class="switch-row"><input type="checkbox" data-frame-item="lens" checked><span>렌즈</span></label>
+            <label class="switch-row"><input type="checkbox" data-frame-item="focalLength" checked><span>초점거리</span></label>
+            <label class="switch-row"><input type="checkbox" data-frame-item="aperture" checked><span>조리개</span></label>
+            <label class="switch-row"><input type="checkbox" data-frame-item="shutter" checked><span>셔터</span></label>
+            <label class="switch-row"><input type="checkbox" data-frame-item="exposureComp" checked><span>노출 보정</span></label>
+            <label class="switch-row"><input type="checkbox" data-frame-item="film" checked><span>필름</span></label>
+            <label class="switch-row"><input type="checkbox" data-frame-item="ei" checked><span>감도 (EI)</span></label>
+            <label class="switch-row"><input type="checkbox" data-frame-item="process" checked><span>현상 방식</span></label>
+            <label class="switch-row"><input type="checkbox" data-frame-item="lab" checked><span>현상소</span></label>
+          </div>
+        </section>
+        <p id="frame-items-guide" class="export-blocker" role="status" hidden></p>
+      </div>
       <label id="roll-frame-row" class="switch-row" hidden>
         <input id="roll-frame-label" type="checkbox">
         <span>롤·프레임 번호 표시</span>
@@ -379,7 +417,7 @@
       <div class="export-bottom-spacer"></div>
       <footer class="bottom-bar export-bottom-bar">
         <p class="web-save-location">웹: 내려받기 또는 공유 창으로 저장해요.</p>
-        <p id="export-blocker" class="export-blocker">사진만·간단히·자세히 중에서 하나를 골라 주세요.</p>
+        <p id="export-blocker" class="export-blocker">프레임 삽입 여부를 선택해 주세요.</p>
         <button id="export-button" class="primary" type="button" disabled>전체 0장 내보내기</button>
         <div id="single-photo-actions" class="single-photo-actions" hidden>
           <button id="single-photo-share" class="secondary" type="button">공유하기</button>

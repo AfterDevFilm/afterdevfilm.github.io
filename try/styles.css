@@ -1100,7 +1100,7 @@ h2 {
 }
 .mode-options {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 .mode-options label { position: relative; }
@@ -1137,6 +1137,14 @@ h2 {
   font-size: 0.875rem;
   line-height: 1.25rem;
 }
+.mode-options input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 3px; }
+.mode-options input:disabled + span { opacity: 0.4; cursor: default; }
+#frame-choice-title { font-size: 1.0625rem; line-height: 1.5rem; word-break: keep-all; }
+#frame-settings { margin-top: var(--section-gap); }
+.frame-items-section { margin-top: var(--section-gap); }
+#frame-items-toggle { flex: 1; text-align: left; white-space: normal; word-break: keep-all; }
+#toggle-frame-items { flex: none; white-space: nowrap; }
+#frame-items-list .switch-row { margin-top: 0; }
 .switch-row {
   display: flex;
   min-height: 48px;
