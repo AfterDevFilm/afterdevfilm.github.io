@@ -1,1 +1,1 @@
-export const UPDATE_NOTE={date:"12월 6일 ·",text:"'사진만'으로 내려받은 사진 중 일부가 방향이 틀어져 저장되던 문제를 고쳤어요."};
+export const UPDATE_NOTE={date:"12월 11일 ·",text:"사진에 135·120 필름띠 프레임을 씌워 저장할 수 있어요."};

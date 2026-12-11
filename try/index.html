@@ -321,7 +321,32 @@
       </fieldset>
       <p id="frame-card-guide" class="export-blocker" role="status" hidden></p>
       <div id="frame-settings" hidden>
-        <div class="segmented-row">
+        <div id="frame-style-row" class="segmented-row" >
+          <span class="setting-label">스타일</span>
+          <div class="segmented three" role="group" aria-label="스타일">
+            <button type="button" data-frame-style="basic" aria-pressed="false">기본</button>
+            <button type="button" data-frame-style="film_135" aria-pressed="false">135</button>
+            <button type="button" data-frame-style="film_120" aria-pressed="false">120</button>
+          </div>
+        </div>
+        <div id="film-size-row" class="segmented-row" hidden>
+          <span class="setting-label">필름 크기</span>
+          <div class="segmented four" role="group" aria-label="필름 크기">
+            <button type="button" data-film120-format="6x4.5" aria-pressed="false">6×4.5</button>
+            <button type="button" data-film120-format="6x6" aria-pressed="false">6×6</button>
+            <button type="button" data-film120-format="6x7" aria-pressed="false">6×7</button>
+            <button type="button" data-film120-format="6x9" aria-pressed="false">6×9</button>
+          </div>
+        </div>
+        <div id="film-tone-row" class="segmented-row" hidden>
+          <span class="setting-label">띠 색</span>
+          <div class="segmented three" role="group" aria-label="띠 색">
+            <button type="button" data-strip-tone="negative" aria-pressed="false">네거티브</button>
+            <button type="button" data-strip-tone="positive" aria-pressed="false">포지티브</button>
+            <button type="button" data-strip-tone="monochrome" aria-pressed="false">흑백</button>
+          </div>
+        </div>
+        <div id="caption-rows-row" class="segmented-row">
           <span class="setting-label">줄 수</span>
           <div class="segmented" role="group" aria-label="줄 수">
             <button type="button" data-caption-rows="1" aria-label="줄 수, 한 줄" aria-pressed="false">한 줄</button>
@@ -359,7 +384,11 @@
       </div>
       <label id="roll-frame-row" class="switch-row" hidden>
         <input id="roll-frame-label" type="checkbox">
-        <span>롤·프레임 번호 표시</span>
+        <span id="roll-frame-copy">롤·프레임 번호 표시</span>
+      </label>
+      <label id="cut-number-row" class="switch-row" hidden>
+        <input id="cut-number-label" type="checkbox">
+        <span>컷 번호 표시</span>
       </label>
       <label id="rgb-histogram-row" class="switch-row" hidden>
         <input id="rgb-histogram" type="checkbox">
