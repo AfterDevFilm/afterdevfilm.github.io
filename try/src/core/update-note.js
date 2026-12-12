@@ -1,1 +1,1 @@
-export const UPDATE_NOTE={date:"12월 11일 ·",text:"사진에 135·120 필름띠 프레임을 씌워 저장할 수 있어요."};
+export const UPDATE_NOTE={date:"12월 12일 ·",text:"가로 사진도 기본 프레임에서 4:5나 3:4 비율로 저장할 수 있어요."};
